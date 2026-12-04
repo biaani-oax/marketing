@@ -1,0 +1,42 @@
+{
+  "nombre": "Póster clase muestra (enero 2027)",
+  "formato": "poster",
+  "modo": "claro",
+  "etiqueta": "Academia STEAM · sábados",
+  "titulo": [
+    "Ven a probar",
+    "*un sábado*"
+  ],
+  "titulo_tam": 104,
+  "texto": "Mate y física + proyectos maker con 3D, láser y robótica. Regresamos el sábado 9 de enero de 2027.",
+  "lista": [
+    {
+      "icono": "matematicas/fraccion-pastel",
+      "texto": "Primaria",
+      "sub": "clase muestra",
+      "dato": "{{muestra.primaria}}"
+    },
+    {
+      "icono": "ingenieria/engranes",
+      "texto": "Secundaria",
+      "sub": "clase muestra",
+      "dato": "{{muestra.secundaria}}"
+    },
+    {
+      "icono": "ilustraciones/robot",
+      "texto": "Bachillerato",
+      "sub": "clase muestra",
+      "dato": "{{muestra.bachillerato}}"
+    }
+  ],
+  "lista_alto": 92,
+  "cta": {
+    "titulo": "Aparta por WhatsApp",
+    "texto": "{{whatsapp}}"
+  },
+  "pie": "9 de Agosto #118, La Cieneguita · {{instagram}}",
+  "fuentes": [
+    "biaani/base-conocimiento/01_info_general.md → Clase muestra, Datos de contacto",
+    "biaani/base-conocimiento/02_talleres_mes.md → regreso el 9 de enero de 2027"
+  ]
+}

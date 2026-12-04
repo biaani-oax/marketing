@@ -1,0 +1,43 @@
+{
+  "nombre": "Regreso a clases: sábado 9 de enero",
+  "formato": "historia",
+  "modo": "oscuro",
+  "etiqueta": "Sábado 9 de enero 2027",
+  "titulo": [
+    "¿Y si este año",
+    "*sí* entiende",
+    "las fracciones?"
+  ],
+  "titulo_tam": 100,
+  "texto": "Regresamos el sábado 9 de enero. Ven a una clase muestra.",
+  "texto_tam": 52,
+  "lista": [
+    {
+      "icono": "matematicas/fraccion-pastel",
+      "texto": "Clase muestra",
+      "sub": "primaria",
+      "dato": "{{muestra.primaria}}"
+    }
+  ],
+  "lista_alto": 140,
+  "iconos": [
+    "ilustraciones/robot"
+  ],
+  "cta": {
+    "titulo": "Aparta tu lugar",
+    "texto": "WhatsApp {{whatsapp}}"
+  },
+  "fuentes": [
+    "biaani/base-conocimiento/02_talleres_mes.md → Resumen de diciembre 2026 (regreso el 9 de enero de 2027)",
+    "biaani/base-conocimiento/01_info_general.md → Clase muestra"
+  ],
+  "publicacion": {
+    "redes": [
+      "Estado de WhatsApp",
+      "Historia de Instagram",
+      "Historia de Facebook"
+    ],
+    "texto": "Regresamos el sábado 9 de enero de 2027. Clase muestra: {{muestra.primaria}} primaria, {{muestra.secundaria}} secundaria, {{muestra.bachillerato}} bachillerato (se abona a la primera mensualidad). WhatsApp {{whatsapp}}.",
+    "alt": "Historia vertical en modo oscuro: '¿Y si este año sí entiende las fracciones?'. La academia regresa el sábado 9 de enero; clase muestra de primaria y botón para apartar lugar por WhatsApp."
+  }
+}

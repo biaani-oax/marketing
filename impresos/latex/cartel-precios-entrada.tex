@@ -1,0 +1,45 @@
+% Cartel de horarios y precios para la entrada (carta vertical).
+% Idea de biaani/planes-y-guias/plan-comunicacion.md §12-A. Los precios NO se escriben aquí:
+% \dato{...} los trae de biaani/base-conocimiento/01_info_general.md al compilar.
+%   python impresos/latex/compilar.py impresos/latex/cartel-precios-entrada.tex
+\documentclass{biaani-impreso}
+\begin{document}
+
+\encabezado{Aprender haciendo,}{cada sábado.}
+\etiqueta{Sábados · 8:00 a 14:00 h}\hspace{3mm}\etiqueta{Cupo: 12 alumnos}
+\vspace{6mm}
+
+\begin{caja}{\icono{birrete} Membresía mensual}
+\renewcommand\arraystretch{1.5}
+\begin{tabular}{@{}>{\bfseries}p{40mm}>{\ttfamily}p{36mm}>{\ttfamily}p{44mm}>{\ttfamily}p{30mm}@{}}
+  & \normalfont\small Completa & \normalfont\small Completa + examen & \normalfont\small Media \\
+\midrule
+Primaria     & \dato{completa.primaria}     & \dato{examen.primaria}     & \dato{media.primaria} \\
+Secundaria   & \dato{completa.secundaria}   & \dato{examen.secundaria}   & \dato{media.secundaria} \\
+Bachillerato & \dato{completa.bachillerato} & \dato{examen.bachillerato} & \dato{media.bachillerato} \\
+\end{tabular}
+
+\smallskip
+\small \textbf{Completa:} 1 h de regularización + 2 h de maker + 1 h libre. \textbf{Media:} una de las dos áreas, 1.5 h + 30 min libres.
+\end{caja}
+
+\begin{minipage}[t]{0.49\linewidth}
+\begin{caja}[verdetinte]{\icono{calendario} Clase muestra}
+Primaria \hfill \datos{\dato{muestra.primaria}}\par
+Secundaria \hfill \datos{\dato{muestra.secundaria}}\par
+Bachillerato \hfill \datos{\dato{muestra.bachillerato}}\par
+\small Si te inscribes, se abona a tu primera mensualidad.
+\end{caja}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\begin{caja}[azultinte]{\icono{medalla} Inscripción}
+Con kit de bienvenida \hfill \datos{\dato{inscripcion}}\par
+\small Libreta personalizada, lápiz grabado con láser, goma, gafete y llavero.
+\end{caja}
+\end{minipage}
+
+\vfill
+\cta{Escríbenos por WhatsApp}{\dato{whatsapp}}
+\datos{\small \dato{instagram} \quad·\quad \dato{direccion}}
+
+\end{document}

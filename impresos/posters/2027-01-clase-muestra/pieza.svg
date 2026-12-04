@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- BIAANI · Póster clase muestra (enero 2027) · poster 816×1056 · modo claro · editable en Inkscape -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 1056"><title>Póster clase muestra (enero 2027) · poster 816×1056 · modo claro</title>
+<style>.f{font-family:"Nunito","Montserrat",Arial,sans-serif} .m{font-family:"Space Mono","DejaVu Sans Mono",monospace} .fondo{fill:#F4EBDC} .tx{fill:#20201E} .az{fill:#4B49E8} .vd{fill:#8AB801} .na{fill:#F16A3A} .k{fill:#20201E} .h{fill:#F4EBDC} .sup{fill:#FFFFFF;fill-opacity:.6} .o{stroke:#20201E;stroke-width:3;stroke-linejoin:round}</style>
+<defs><pattern id="patron-pieza" width="448" height="336" patternUnits="userSpaceOnUse"><path fill="#8AB801" transform="rotate(270 28.0 28.0)" d="M13,9 H28.0 A19.0,19.0 0 0 1 28.0,47 H13 Z"/><rect fill="#8AB801" x="124" y="12" width="32" height="32" rx="7"/><path fill="#8AB801" transform="rotate(270 252.0 28.0)" d="M233,47 V9 A38,38 0 0 1 271,47 Z"/><g transform="rotate(90 308.0 28.0)"><path d="M294,14 L322,42" stroke="#20201E" stroke-width="5" stroke-linecap="round"/><circle fill="#8AB801" cx="294" cy="14" r="7"/><circle fill="#4B49E8" cx="322" cy="42" r="7"/></g><path fill="#20201E" transform="rotate(0 364.0 28.0)" d="M345,47 V9 A38,38 0 0 1 383,47 Z"/><path fill="#20201E" transform="rotate(0 420.0 28.0)" d="M420.0,11 L439,45 H401 Z" stroke="#20201E" stroke-width="4" stroke-linejoin="round"/><path fill="#4B49E8" transform="rotate(0 84.0 84.0)" d="M65,103 V65 A38,38 0 0 1 103,103 Z"/><rect fill="#8AB801" x="124" y="68" width="32" height="32" rx="7"/><g transform="rotate(0 196.0 84.0)"><path d="M182,70 L210,98" stroke="#20201E" stroke-width="5" stroke-linecap="round"/><circle fill="#F16A3A" cx="182" cy="70" r="7"/><circle fill="#4B49E8" cx="210" cy="98" r="7"/></g><rect fill="#20201E" x="236" y="68" width="32" height="32" rx="7"/><path fill="#20201E" transform="rotate(90 308.0 84.0)" d="M289,103 V65 A38,38 0 0 1 327,103 Z"/><path fill="#8AB801" transform="rotate(0 364.0 84.0)" d="M349,65 H364.0 A19.0,19.0 0 0 1 364.0,103 H349 Z"/><path d="M19.0,140.0 H37.0 M28.0,131.0 V149.0" stroke="#20201E" stroke-width="4" stroke-linecap="round"/><path fill="#F16A3A" transform="rotate(270 84.0 140.0)" d="M69,121 H84.0 A19.0,19.0 0 0 1 84.0,159 H69 Z"/><path fill="#4B49E8" transform="rotate(90 140.0 140.0)" d="M125,121 H140.0 A19.0,19.0 0 0 1 140.0,159 H125 Z"/><circle fill="#4B49E8" cx="196.0" cy="140.0" r="14.4"/><path fill="#F16A3A" transform="rotate(180 308.0 140.0)" d="M293,121 H308.0 A19.0,19.0 0 0 1 308.0,159 H293 Z"/><circle fill="#20201E" cx="412.0" cy="132.0" r="3"/><circle fill="#20201E" cx="412.0" cy="148.0" r="3"/><circle fill="#20201E" cx="428.0" cy="132.0" r="3"/><circle fill="#20201E" cx="428.0" cy="148.0" r="3"/><path fill="#8AB801" transform="rotate(270 28.0 196.0)" d="M13,177 H28.0 A19.0,19.0 0 0 1 28.0,215 H13 Z"/><g transform="rotate(0 84.0 196.0)"><path d="M70,182 L98,210" stroke="#20201E" stroke-width="5" stroke-linecap="round"/><circle fill="#F16A3A" cx="70" cy="182" r="7"/><circle fill="#4B49E8" cx="98" cy="210" r="7"/></g><path fill="#4B49E8" transform="rotate(270 140.0 196.0)" d="M125,177 H140.0 A19.0,19.0 0 0 1 140.0,215 H125 Z"/><path fill="#4B49E8" transform="rotate(270 252.0 196.0)" d="M233,215 V177 A38,38 0 0 1 271,215 Z"/><path fill="#8AB801" transform="rotate(180 308.0 196.0)" d="M289,215 V177 A38,38 0 0 1 327,215 Z"/><path fill="#F16A3A" transform="rotate(180 420.0 196.0)" d="M405,177 H420.0 A19.0,19.0 0 0 1 420.0,215 H405 Z"/><path fill="#F16A3A" transform="rotate(180 28.0 252.0)" d="M9,271 V233 A38,38 0 0 1 47,271 Z"/><circle fill="#20201E" cx="84.0" cy="252.0" r="14.4"/><path d="M131.0,252.0 H149.0 M140.0,243.0 V261.0" stroke="#20201E" stroke-width="4" stroke-linecap="round"/><path fill="#8AB801" transform="rotate(90 196.0 252.0)" d="M181,233 H196.0 A19.0,19.0 0 0 1 196.0,271 H181 Z"/><g transform="rotate(270 252.0 252.0)"><path d="M238,238 L266,266" stroke="#20201E" stroke-width="5" stroke-linecap="round"/><circle fill="#8AB801" cx="238" cy="238" r="7"/><circle fill="#F16A3A" cx="266" cy="266" r="7"/></g><path d="M299.0,252.0 H317.0 M308.0,243.0 V261.0" stroke="#20201E" stroke-width="4" stroke-linecap="round"/><circle fill="#F16A3A" cx="364.0" cy="252.0" r="14.4"/><g transform="rotate(270 420.0 252.0)"><path d="M406,238 L434,266" stroke="#20201E" stroke-width="5" stroke-linecap="round"/><circle fill="#8AB801" cx="406" cy="238" r="7"/><circle fill="#F16A3A" cx="434" cy="266" r="7"/></g><path fill="#8AB801" transform="rotate(90 28.0 308.0)" d="M9,327 V289 A38,38 0 0 1 47,327 Z"/><path fill="#20201E" transform="rotate(90 84.0 308.0)" d="M84.0,291 L103,325 H65 Z" stroke="#20201E" stroke-width="4" stroke-linejoin="round"/><path fill="#F16A3A" transform="rotate(90 140.0 308.0)" d="M121,327 V289 A38,38 0 0 1 159,327 Z"/><path fill="#4B49E8" transform="rotate(0 196.0 308.0)" d="M196.0,291 L215,325 H177 Z" stroke="#4B49E8" stroke-width="4" stroke-linejoin="round"/><circle fill="#F16A3A" cx="252.0" cy="308.0" r="14.4"/><circle fill="#F16A3A" cx="364.0" cy="308.0" r="14.4"/><path d="M411.0,308.0 H429.0 M420.0,299.0 V317.0" stroke="#20201E" stroke-width="4" stroke-linecap="round"/></pattern><radialGradient id="vin-pieza" cx="50%" cy="50%" r="75%"><stop offset="0.55" stop-color="#000"/><stop offset="0.98" stop-color="#fff"/></radialGradient><mask id="mask-pieza"><rect width="816" height="1056" fill="url(#vin-pieza)"/></mask></defs><g id="fondo"><rect width="816" height="1056" fill="#F4EBDC"/><rect width="816" height="1056" fill="url(#patron-pieza)" mask="url(#mask-pieza)" opacity="0.16"/></g>
+<style>
+    #logo .carbon{fill:#20201E} #logo .hueso{fill:#F4EBDC} #logo .azul{fill:#4B49E8} #logo .verde{fill:#8AB801} #logo .naranja{fill:#F16A3A}
+    #logo .tag{font-family:"Montserrat","Arial",sans-serif;font-weight:800;letter-spacing:12px}
+  </style><g id="logo" transform="translate(56,56) scale(0.15583)"><g id="B" transform="matrix(0.94117648,0,0,0.94117648,-10.266858,30.488449)">
+    <path class="carbon" d="m 29.463415,105.7472 c 0,-20.107525 10.574713,-30.161288 31.724138,-30.161288 H 229.46342 c 70.80458,0 106.20689,28.333338 106.20689,85.000008 0,33.81718 -12.87355,57.12366 -38.62069,69.91933 34.94252,11.88174 52.41379,40.21506 52.41379,85.00002 0,66.72044 -35.86206,100.08064 -107.58621,100.08064 H 61.187553 c -21.149425,0 -31.724138,-10.51075 -31.724138,-31.53225 z m 84.742495,33.90419 0.0129,88.93505 84.71099,0.0374 c 37.54475,0.0166 56.72762,-14.91346 56.72762,-45.07476 0,-29.24735 -19.66699,-43.89769 -59.20721,-43.89769 z m 0.82748,185.7007 1.26258,37.22529 82.12186,-0.051 c 37.00176,-0.0229 58.54979,-14.53234 58.14419,-45.60499 -0.42399,-32.48182 -27.76227,-43.08858 -59.30427,-43.04066 l -82.06518,1.48875 z"/>
+    <path class="verde" d="m 113.23992,138.40945 h 87.90016 q 56.25611,0 56.25611,47.01294 0,44.4011 -56.25611,44.4011 h -87.90016 z"/>
+    <path class="azul" d="m 113.48383,272.7209 h 88.26239 q 56.48796,0 56.48796,47.20668 0,44.58411 -56.48796,44.58411 h -88.26239 z"/>
+  </g>
+  <g id="i1" transform="matrix(0.94117647,0,0,0.94117647,30.649273,30.488454)">
+    <rect class="carbon" x="362.98325" y="185.58591" width="90" height="230" rx="23.906"/>
+    <circle class="naranja" cx="407.98322" cy="120.58591" r="45"/>
+  </g>
+  <g id="A1" transform="matrix(0.88888893,0,0,0.88888893,54.038355,47.958667)">
+    <path class="carbon" d="M 489.36339,386.676 609.30845,91.016447 q 11.99451,-30.6383 44.9794,-30.6383 32.98489,0 44.9794,30.6383 L 820.71163,386.676 q 13.49382,33.70213 -22.4897,33.70213 H 745.74596 L 654.28785,193.65474 562.82974,420.37813 h -52.47597 q -34.4842,0 -20.99038,-33.70213 z"/>
+    <path class="verde" d="m 654.63238,261.16347 71.4919,157.7679 c 0,0 -142.6176,0.70217 -142.98379,0 -0.34671,-0.66484 71.49189,-157.7679 71.49189,-157.7679 z"/>
+  </g>
+  <g id="A2">
+    <path class="carbon" d="M 806.12887,391.67068 912.7467,128.86218 q 10.66179,-27.23405 39.98169,-27.23405 29.31991,0 39.98168,27.23405 l 107.95063,262.8085 q 11.9944,29.95745 -19.9909,29.95745 h -46.6453 l -81.29611,-201.53191 -81.2961,201.53191 h -46.64531 q -30.65263,0 -18.65811,-29.95745 z"/>
+    <path class="azul" d="m 952.44761,279.40682 63.30009,139.69033 c 0,0 -126.27597,0.62172 -126.6002,0 -0.30698,-0.58866 63.30011,-139.69033 63.30011,-139.69033 z"/>
+  </g>
+  <g id="N" transform="matrix(0.88888868,0,0,0.88888868,124.77262,47.958677)">
+    <path class="carbon" d="m 1122.9515,92.513047 c 0,-21.255609 10.6448,-31.883402 31.9344,-31.883402 0,0 17.9937,-0.29486 47.8877,-0.246037 22.2819,0.03635 46.187,39.576459 53.1407,48.560112 6.2018,8.01223 110.8996,135.74012 110.8996,135.74012 V 92.513047 c 0,-21.255609 10.6448,-31.883402 31.9344,-31.883402 h 40.6438 c 21.2897,0 31.9344,10.627793 31.9344,31.883402 V 388.15917 c 0,21.25562 -10.6447,31.88341 -31.9344,31.88341 0,0 -0.3343,0.0795 -29.4823,0.0726 -21.6229,-0.005 -27.4802,3.73273 -44.6146,-16.80963 -43.2018,-51.79465 -137.8313,-167.31717 -137.8313,-167.31717 v 152.17079 c 0,21.25562 -10.6448,31.88341 -31.9344,31.88341 h -40.6436 c -21.2896,0 -31.9344,-10.62779 -31.9344,-31.88341 z"/>
+    <path class="hueso" d="m 1169.5718,113.5009 17.1077,-17.49569 251.3261,279.59033 -17.1077,17.4957 z"/>
+    <circle class="verde" cx="1178.7311" cy="114.91672" r="37.058823"/>
+    <circle class="azul" cx="1416.9108" cy="366.18597" r="37.058823"/>
+  </g>
+  <g id="i2" transform="matrix(0.94117647,0,0,0.94117647,95.582777,30.488454)">
+    <rect class="carbon" x="1480.8459" y="185.58591" width="90" height="230" rx="23.906"/>
+    <circle class="naranja" cx="1525.8459" cy="120.58591" r="45"/>
+  </g>
+  <text id="descriptor" class="carbon tag" x="126.20827" y="485.50195" transform="scale(0.97331634,1.0274152)" font-size="62.0821">ACADEMIA STEAM · MAKER SPACE</text>
+</g>
+<g id="etiqueta" transform="rotate(-2 237 195)"><rect x="56" y="173" width="363" height="43" rx="22" class="vd o"/><text x="74" y="202" class="m k" font-size="23" font-weight="700">ACADEMIA STEAM · SÁBADOS</text></g>
+<g id="titular">
+<text x="56" y="321" class="f tx" font-size="79" font-weight="900">Ven a probar</text>
+<text x="56" y="406" class="f tx" font-size="79" font-weight="900"><tspan class="az">un sábado</tspan></text>
+</g>
+<g id="texto">
+<text x="56" y="471" class="f tx" font-size="32" font-weight="600">Mate y física + proyectos maker con 3D, láser</text>
+<text x="56" y="511" class="f tx" font-size="32" font-weight="600">y robótica. Regresamos el sábado 9 de enero de</text>
+<text x="56" y="551" class="f tx" font-size="32" font-weight="600">2027.</text>
+</g>
+<g id="lista">
+<g id="item-1" transform="rotate(-0.8 408 608)">
+<rect x="56" y="573" width="704" height="70" rx="20" class="sup o"/>
+<g id="icono-fraccion-pastel"><svg x="70" y="587" width="42" height="42" viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" fill="#F4EBDC" stroke="#20201E" stroke-width="3"/><path d="M32,32 L32,10 A22,22 0 0 1 54,32 Z" fill="#F16A3A" stroke="#20201E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M32,10 V54 M10,32 H54" fill="none" stroke="#20201E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></g>
+<text x="739" y="620" class="m az" font-size="33" font-weight="700" text-anchor="end">$200</text>
+<text x="129" y="605" class="f tx" font-size="29" font-weight="800">Primaria</text>
+<text x="129" y="635" class="f tx" font-size="21" font-weight="600">clase muestra</text>
+</g>
+<g id="item-2" transform="rotate(0.8 408 694)">
+<rect x="56" y="659" width="704" height="70" rx="20" class="sup o"/>
+<g id="icono-engranes"><svg x="70" y="673" width="42" height="42" viewBox="0 0 64 64"><path d="M35.8,23.7 L40.9,24.2 L40.9,27.8 L35.8,28.3 L33.1,33.8 L35.9,38.1 L33.2,40.3 L29.6,36.6 L23.6,38.0 L22.0,42.9 L18.5,42.1 L19.1,37.0 L14.4,33.2 L9.5,34.9 L8.0,31.7 L12.4,29.0 L12.4,23.0 L8.0,20.3 L9.5,17.1 L14.4,18.8 L19.1,15.0 L18.5,9.9 L22.0,9.1 L23.6,14.0 L29.6,15.4 L33.2,11.7 L35.9,13.9 L33.1,18.2 Z" fill="#4B49E8" stroke="#20201E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="26" r="4" fill="#F4EBDC" stroke="#20201E" stroke-width="3"/><path d="M52.8,42.3 L56.9,42.6 L56.9,45.4 L52.8,45.7 L49.9,50.8 L51.6,54.5 L49.3,55.9 L46.9,52.5 L41.1,52.5 L38.7,55.9 L36.4,54.5 L38.1,50.8 L35.2,45.7 L31.1,45.4 L31.1,42.6 L35.2,42.3 L38.1,37.2 L36.4,33.5 L38.7,32.1 L41.1,35.5 L46.9,35.5 L49.3,32.1 L51.6,33.5 L49.9,37.2 Z" fill="#8AB801" stroke="#20201E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="44" r="3" fill="#F4EBDC" stroke="#20201E" stroke-width="3"/></svg></g>
+<text x="739" y="706" class="m az" font-size="33" font-weight="700" text-anchor="end">$250</text>
+<text x="129" y="691" class="f tx" font-size="29" font-weight="800">Secundaria</text>
+<text x="129" y="721" class="f tx" font-size="21" font-weight="600">clase muestra</text>
+</g>
+<g id="item-3" transform="rotate(-0.8 408 780)">
+<rect x="56" y="746" width="704" height="70" rx="20" class="sup o"/>
+<g id="icono-robot"><svg x="70" y="759" width="42" height="42" viewBox="56 2 150 124"><style>.f{font-family:"Nunito","Montserrat",Arial,sans-serif} .eq{font-family:"Cambria Math","STIX Two Math",Georgia,serif;font-style:italic}.ink{fill:#20201E} .az{fill:#4B49E8} .vd{fill:#8AB801} .na{fill:#F16A3A} .hueso{fill:#F4EBDC}.o{stroke:#20201E;stroke-width:3;stroke-linejoin:round} .ln{fill:none;stroke:#20201E;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}</style><path class="ln" d="M109,28 V17"/><circle cx="109" cy="13" r="4.5" class="na o"/><rect x="73" y="40" width="7" height="14" rx="2" class="ink"/><rect x="138" y="40" width="7" height="14" rx="2" class="ink"/>
+<rect x="79" y="28" width="60" height="42" rx="13" class="vd o"/><circle cx="97" cy="47" r="5.5" class="ink"/><circle cx="121" cy="47" r="5.5" class="ink"/><path class="ln" d="M99,59 Q109,66 119,59"/>
+<rect x="103" y="70" width="12" height="6" class="ink"/><path class="ln" d="M84,84 L64,98 M134,84 L154,68" style="stroke-width:6"/>
+<rect x="84" y="76" width="50" height="34" rx="9" class="na o"/><circle cx="109" cy="93" r="6" class="hueso o"/><rect x="92" y="110" width="11" height="8" rx="2" class="ink"/><rect x="115" y="110" width="11" height="8" rx="2" class="ink"/>
+<rect x="154" y="14" width="46" height="26" rx="13" class="hueso o"/><text class="f ink" x="177" y="32" font-size="12" font-weight="800" text-anchor="middle">¡Hola!</text></svg></g>
+<text x="739" y="792" class="m az" font-size="33" font-weight="700" text-anchor="end">$300</text>
+<text x="129" y="777" class="f tx" font-size="29" font-weight="800">Bachillerato</text>
+<text x="129" y="807" class="f tx" font-size="21" font-weight="600">clase muestra</text>
+</g>
+</g>
+<g id="cta" transform="rotate(-1.5 408 905)"><rect x="56" y="838" width="704" height="134" rx="20" class="na o"/><text x="83" y="901" class="f k" font-size="38" font-weight="900">Aparta por WhatsApp</text>
+<text x="83" y="940" class="m k" font-size="30" font-weight="700">951 707 1757</text>
+</g>
+<text id="pie" x="56" y="1008" class="m tx" font-size="20">9 de Agosto #118, La Cieneguita · @biaaniacademia</text>
+</svg>

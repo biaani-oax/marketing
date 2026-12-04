@@ -17,3 +17,23 @@ videos/hyperframes/proyectos/*/AGENTS.md
 *.mp4
 *.mov
 *.webm
+
+# solo vector y texto: los PNG/JPG/PDF se exportan en tu computadora y no se suben
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.heic
+redes/**/*.pdf
+impresos/**/*.pdf
+# LaTeX: generados por impresos/latex/compilar.py
+impresos/latex/datos-central.tex
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz
+*.xdv
+__pycache__/
