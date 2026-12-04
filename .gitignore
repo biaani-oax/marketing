@@ -1,0 +1,19 @@
+# sistema
+.DS_Store
+Thumbs.db
+node_modules/
+
+# videos HyperFrames: en cada proyecto solo se guardan video.json, guion.md, assets/ y escenas-propias/
+# todo lo demás lo genera "npm run armar" y los MP4 se quedan en tu computadora
+videos/hyperframes/proyectos/*/index.html
+videos/hyperframes/proyectos/*/meta.json
+videos/hyperframes/proyectos/*/hyperframes.json
+videos/hyperframes/proyectos/*/compositions/
+videos/hyperframes/proyectos/*/kit/
+videos/hyperframes/proyectos/*/renders/
+videos/hyperframes/proyectos/*/.hyperframes/
+videos/hyperframes/proyectos/*/CLAUDE.md
+videos/hyperframes/proyectos/*/AGENTS.md
+*.mp4
+*.mov
+*.webm

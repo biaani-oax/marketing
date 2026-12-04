@@ -1,0 +1,33 @@
+/* BIAANI · fuentes de marca incluidas en este repo (licencia OFL, ver fuentes/OFL-*.txt)
+   Así los videos y páginas se ven igual en cualquier computadora, aunque no tenga las fuentes instaladas.
+   Uso en HTML: <link rel="stylesheet" href=".../tokens.css"> y DESPUÉS <link ... href=".../fuentes.css">.
+   Solo subconjunto latino (incluye á é í ó ú ñ ü ¿ ¡). */
+
+@font-face { font-family: "Nunito"; font-weight: 600; font-style: normal; font-display: block;
+  src: url("fuentes/nunito-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 800; font-style: normal; font-display: block;
+  src: url("fuentes/nunito-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 900; font-style: normal; font-display: block;
+  src: url("fuentes/nunito-latin-900-normal.woff2") format("woff2"); }
+
+@font-face { font-family: "Space Mono"; font-weight: 400; font-style: normal; font-display: block;
+  src: url("fuentes/space-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Space Mono"; font-weight: 700; font-style: normal; font-display: block;
+  src: url("fuentes/space-mono-latin-700-normal.woff2") format("woff2"); }
+
+/* Ecuaciones decorativas (garabatos matemáticos en itálica) */
+@font-face { font-family: "STIX Two Text"; font-weight: 400; font-style: italic; font-display: block;
+  src: url("fuentes/stix-two-text-latin-400-italic.woff2") format("woff2"); }
+
+/* Solo para el descriptor del logo */
+@font-face { font-family: "Montserrat"; font-weight: 800; font-style: normal; font-display: block;
+  src: url("fuentes/montserrat-latin-800-normal.woff2") format("woff2"); }
+
+/* Al cargar este archivo DESPUÉS de tokens.css, las variables de fuente apuntan solo
+   a las fuentes incluidas arriba (HyperFrames marca error si una fuente no tiene @font-face). */
+:root {
+  --fuente-titulos: "Nunito", sans-serif;
+  --fuente-texto:   "Nunito", sans-serif;
+  --fuente-datos:   "Space Mono", monospace;
+  --fuente-mate:    "STIX Two Text", serif;
+}

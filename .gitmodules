@@ -1,0 +1,3 @@
+[submodule "biaani"]
+	path = biaani
+	url = ../biaani.git

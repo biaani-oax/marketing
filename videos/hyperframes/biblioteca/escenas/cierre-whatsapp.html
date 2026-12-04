@@ -1,0 +1,46 @@
+<!-- ESCENA: cierre-whatsapp — logo + botón naranja "Escríbenos por WhatsApp" + número + línea final.
+     El número sale solo del repositorio central si dejas "{{whatsapp}}". -->
+<template>
+  <style>
+    #__ID__ { position: absolute; inset: 0; padding: 260px 210px 440px 120px;
+      display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 52px; }
+    #__ID__ .logo svg { width: 720px; height: auto; display: block; }
+    #__ID__ .cta { background: var(--naranja); color: var(--carbon); border: var(--trazo) solid var(--contorno);
+      border-radius: var(--radio); padding: 40px 48px; transform: rotate(-2deg); }
+    #__ID__ .accion { font-family: var(--fuente-titulos); font-weight: 900; font-size: 62px; line-height: 1.05; }
+    #__ID__ .numero { font-family: var(--fuente-datos); font-weight: 700; font-size: 58px; margin-top: 12px; }
+    #__ID__ .linea { font-family: var(--fuente-datos); font-weight: 700; font-size: 34px; letter-spacing: 1px; }
+  </style>
+  <div id="__ID__" data-composition-id="__ID__" data-width="1080" data-height="1920"
+       data-composition-variables='[
+         {"id":"duracion","type":"number","label":"Duración (la pone el script)","default":4},
+         {"id":"accion","type":"string","label":"Llamado a la acción","default":"Escríbenos por WhatsApp"},
+         {"id":"numero","type":"string","label":"Número (usa {{whatsapp}})","default":"{{whatsapp}}"},
+         {"id":"linea","type":"string","label":"Línea final (opcional)","default":""}
+       ]'>
+    <div id="__ID__-logo" class="logo"></div>
+    <div id="__ID__-cta" class="cta">
+      <div id="__ID__-accion" class="accion"></div>
+      <div id="__ID__-numero" class="numero"></div>
+    </div>
+    <div id="__ID__-linea" class="linea"></div>
+  </div>
+  <script>
+    (function () {
+      const v = window.__hyperframes.getVariables();
+      const B = window.BIAANI;
+      const $ = (s) => document.getElementById("__ID__-" + s);
+      $("logo").innerHTML = B.logo.oscuro;
+      $("accion").textContent = v.accion;
+      $("numero").textContent = String(v.numero).includes("{{") ? B.datos.whatsapp : v.numero;
+      $("linea").textContent = v.linea;
+      $("linea").style.display = v.linea ? "" : "none";
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#__ID__-logo", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.6)" }, 0);
+      tl.fromTo("#__ID__-cta", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.8)" }, 0.5);
+      tl.fromTo("#__ID__-linea", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.0);
+      tl.to("#__ID__-cta", { scale: 1.05, duration: 0.35, yoyo: true, repeat: 3, ease: "sine.inOut" }, 1.6);
+      window.__timelines["__ID__"] = tl;
+    })();
+  </script>
+</template>

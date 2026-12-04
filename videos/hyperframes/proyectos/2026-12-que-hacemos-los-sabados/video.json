@@ -1,0 +1,17 @@
+{
+  "titulo": "¿Qué hacemos los sábados en Biaani?",
+  "formato": "vertical",
+  "modo": "oscuro",
+  "escenas": [
+    { "id": "fondo", "escena": "fondo", "capa": "fondo" },
+    { "id": "gancho", "escena": "gancho", "duracion": 3,
+      "valores": { "etiqueta": "SÁBADOS · 8:00 A 14:00", "titulo": "¿Qué hacemos los *sábados* en Biaani?", "icono": "academia/calendario" } },
+    { "id": "regularizacion", "escena": "tarjeta", "duracion": 4,
+      "valores": { "paso": "ÁREA 1", "titulo": "Regularización", "texto": "Matemáticas y física, según tu nivel escolar.", "color": "azul", "icono1": "matematicas/pi", "icono2": "fisica/atomo", "entrada": "izquierda" } },
+    { "id": "maker", "escena": "tarjeta", "duracion": 4,
+      "valores": { "paso": "ÁREA 2", "titulo": "Maker y proyectos", "texto": "Impresión 3D, láser y robótica.", "color": "verde", "icono1": "ingenieria/impresora-3d", "icono2": "ilustraciones/robot", "entrada": "derecha" } },
+    { "id": "cierre", "escena": "cierre-whatsapp", "duracion": 4,
+      "valores": { "accion": "Escríbenos por WhatsApp", "numero": "{{whatsapp}}", "linea": "De primaria a bachillerato" } }
+  ],
+  "audio": []
+}

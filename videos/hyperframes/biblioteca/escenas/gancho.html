@@ -1,0 +1,43 @@
+<!-- ESCENA: gancho — etiqueta + titular grande + ícono. El titular ya está en pantalla en 0 s (es la miniatura en redes).
+     En "titulo", pon *entre asteriscos* la palabra que va en color. -->
+<template>
+  <style>
+    #__ID__ { position: absolute; inset: 0; padding: 260px 210px 440px 120px;
+      display: flex; flex-direction: column; justify-content: center; gap: 56px; }
+    #__ID__ .etiqueta { align-self: flex-start; font-family: var(--fuente-datos); font-weight: 700; font-size: 36px;
+      letter-spacing: 2px; color: var(--carbon); background: var(--verde); padding: 14px 28px; border-radius: 999px;
+      border: var(--trazo) solid var(--contorno); transform: rotate(-2deg); }
+    #__ID__ .titular { font-family: var(--fuente-titulos); font-weight: 900; font-size: 112px; line-height: 1.04; letter-spacing: -1px; }
+    #__ID__ .titular .acento { color: var(--azul); }
+    #__ID__ .iconos { display: flex; gap: 40px; justify-content: center; }
+    #__ID__ .iconos svg { width: 200px; height: 200px; }
+  </style>
+  <div id="__ID__" data-composition-id="__ID__" data-width="1080" data-height="1920"
+       data-composition-variables='[
+         {"id":"duracion","type":"number","label":"Duración (la pone el script)","default":3},
+         {"id":"etiqueta","type":"string","label":"Etiqueta (Space Mono)","default":"SÁBADOS · 8:00 A 14:00"},
+         {"id":"titulo","type":"string","label":"Titular (*palabra* en color)","default":"¿Qué hacemos los *sábados* en Biaani?"},
+         {"id":"icono","type":"string","label":"Ícono (categoria/nombre)","default":"academia/calendario"}
+       ]'>
+    <div id="__ID__-etiqueta" class="etiqueta"></div>
+    <h1 id="__ID__-titulo" class="titular"></h1>
+    <div id="__ID__-iconos" class="iconos"></div>
+  </div>
+  <script>
+    (function () {
+      const v = window.__hyperframes.getVariables();
+      const B = window.BIAANI;
+      document.getElementById("__ID__-etiqueta").textContent = v.etiqueta;
+      document.getElementById("__ID__-etiqueta").style.display = v.etiqueta ? "" : "none";
+      B.texto(document.getElementById("__ID__-titulo"), v.titulo);
+      document.getElementById("__ID__-iconos").innerHTML = B.icono(v.icono);
+      const d = Number(v.duracion) || 3;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#__ID__-titulo", { scale: 0.94 }, { scale: 1, duration: 0.8, ease: "power2.out" }, 0);
+      tl.fromTo("#__ID__-etiqueta", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "back.out(2)" }, 0.2);
+      tl.fromTo("#__ID__-iconos svg", { scale: 0, rotation: -20 }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)" }, 0.8);
+      tl.to("#__ID__", { opacity: 0, y: -60, duration: 0.3, ease: "power2.in" }, d - 0.3);
+      window.__timelines["__ID__"] = tl;
+    })();
+  </script>
+</template>

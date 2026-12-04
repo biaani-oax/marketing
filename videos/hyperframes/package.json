@@ -1,0 +1,19 @@
+{
+  "name": "biaani-videos-hyperframes",
+  "private": true,
+  "type": "module",
+  "description": "Producción de videos Biaani con HyperFrames. Ver README.md",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "preparar": "node scripts/preparar.mjs",
+    "lista": "node scripts/hf.mjs lista",
+    "escenas": "node scripts/hf.mjs escenas",
+    "nuevo": "node scripts/hf.mjs nuevo",
+    "armar": "node scripts/hf.mjs armar",
+    "dev": "node scripts/hf.mjs dev",
+    "check": "node scripts/hf.mjs check",
+    "fotos": "node scripts/hf.mjs fotos",
+    "render": "node scripts/hf.mjs render",
+    "marca": "git -C ../.. submodule update --remote biaani && echo '✓ biaani/ actualizado a la última versión del repositorio central. Revisa y haz commit de biaani/ en marketing.'"
+  }
+}

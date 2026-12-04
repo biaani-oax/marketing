@@ -1,0 +1,18 @@
+{
+  "descripcion_tipo": "Promo 15 s: gancho + 2 tarjetas + cierre con WhatsApp (pilar Promo)",
+  "titulo": "",
+  "formato": "vertical",
+  "modo": "oscuro",
+  "escenas": [
+    { "id": "fondo", "escena": "fondo", "capa": "fondo" },
+    { "id": "gancho", "escena": "gancho", "duracion": 3,
+      "valores": { "etiqueta": "ETIQUETA CORTA", "titulo": "¿Pregunta con *palabra* clave?", "icono": "academia/calendario" } },
+    { "id": "punto-1", "escena": "tarjeta", "duracion": 4,
+      "valores": { "paso": "1", "titulo": "Título", "texto": "Texto corto, máximo diez palabras.", "color": "azul", "icono1": "matematicas/pi", "entrada": "izquierda" } },
+    { "id": "punto-2", "escena": "tarjeta", "duracion": 4,
+      "valores": { "paso": "2", "titulo": "Título", "texto": "Texto corto, máximo diez palabras.", "color": "verde", "icono1": "tecnologia/codigo", "entrada": "derecha" } },
+    { "id": "cierre", "escena": "cierre-whatsapp", "duracion": 4,
+      "valores": { "accion": "Escríbenos por WhatsApp", "numero": "{{whatsapp}}", "linea": "" } }
+  ],
+  "audio": []
+}

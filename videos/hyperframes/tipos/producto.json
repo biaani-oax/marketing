@@ -1,0 +1,16 @@
+{
+  "descripcion_tipo": "Producto 12 s: gancho + producto (imagen, nombre, precio) + cierre (pilar Lo que no sabías)",
+  "titulo": "",
+  "formato": "vertical",
+  "modo": "oscuro",
+  "escenas": [
+    { "id": "fondo", "escena": "fondo", "capa": "fondo" },
+    { "id": "gancho", "escena": "gancho", "duracion": 3,
+      "valores": { "etiqueta": "MAKER SPACE", "titulo": "¿Sabías que hacemos *esto*?", "icono": "ingenieria/cortadora-laser" } },
+    { "id": "producto", "escena": "producto", "duracion": 5,
+      "valores": { "imagen": "", "icono": "ingenieria/impresora-3d", "nombre": "[ PENDIENTE: nombre ]", "detalle": "", "precio": "[ PENDIENTE: precio de 03_catalogo_productos.md ]" } },
+    { "id": "cierre", "escena": "cierre-whatsapp", "duracion": 4,
+      "valores": { "accion": "Cotiza por WhatsApp", "numero": "{{whatsapp}}", "linea": "" } }
+  ],
+  "audio": []
+}
