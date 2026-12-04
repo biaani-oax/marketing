@@ -1,3 +1,9 @@
 [submodule "biaani"]
 	path = biaani
 	url = ../biaani.git
+[submodule "moodle"]
+	path = moodle
+	url = ../moodle.git
+[submodule "webpage"]
+	path = webpage
+	url = ../webpage.git

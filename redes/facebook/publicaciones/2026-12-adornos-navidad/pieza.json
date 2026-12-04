@@ -1,0 +1,53 @@
+{
+  "nombre": "Adornos navideños personalizados",
+  "formato": "cuadrado",
+  "modo": "claro",
+  "etiqueta": "Pide antes del 15 de diciembre",
+  "titulo": [
+    "Adornos con *tu nombre* o tu foto"
+  ],
+  "titulo_tam": 80,
+  "lista": [
+    {
+      "icono": "ingenieria/cortadora-laser",
+      "texto": "MDF con nombre",
+      "dato": "{{precio:Adorno de MDF con nombre}}"
+    },
+    {
+      "icono": "arte/camara",
+      "texto": "MDF con foto",
+      "dato": "{{precio:Adorno de MDF con foto}}"
+    },
+    {
+      "icono": "ingenieria/impresora-3d",
+      "texto": "Figura en 3D",
+      "dato": "{{precio:Figura navideña impresa en 3D}}"
+    }
+  ],
+  "lista_alto": 86,
+  "dato_tam": 40,
+  "cta": {
+    "titulo": "Pídelos por WhatsApp",
+    "texto": "{{whatsapp}}"
+  },
+  "fuentes": [
+    "biaani/base-conocimiento/03_catalogo_productos.md → Adornos navideños personalizados — Navidad 2026"
+  ],
+  "publicacion": {
+    "redes": [
+      "Facebook",
+      "Instagram (feed)",
+      "Catálogo de WhatsApp"
+    ],
+    "texto": "Este año, adornos hechos para tu familia: esferas y siluetas de MDF con nombre o foto, y figuras impresas en 3D.\n\nAdorno de MDF con nombre {{precio:Adorno de MDF con nombre}} · con foto {{precio:Adorno de MDF con foto}} · figura 3D {{precio:Figura navideña impresa en 3D}} · paquete de 6 {{precio:Paquete de 6 adornos}}. Pedido mínimo: 6 adornos (puedes combinar modelos).\n\nFecha límite: 15 de diciembre de 2026 para entregar antes del 24. Pide por WhatsApp al {{whatsapp}}.",
+    "hashtags": [
+      "Biaani",
+      "Navidad",
+      "HechoEnOaxaca",
+      "GrabadoLáser",
+      "Impresión3D",
+      "Oaxaca"
+    ],
+    "alt": "Post cuadrado de Biaani: 'Adornos con tu nombre o tu foto'. Cuatro tarjetas con precios: MDF con nombre, MDF con foto, figura 3D y paquete de 6. Pide antes del 15 de diciembre por WhatsApp."
+  }
+}
