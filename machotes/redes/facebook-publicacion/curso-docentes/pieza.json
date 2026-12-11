@@ -1,0 +1,50 @@
+{
+  "nombre": "Curso de computación e IA para docentes",
+  "formato": "post",
+  "modo": "claro",
+  "fondo": "ciencias",
+  "etiqueta": "Curso de {{curso.docentes.horas}} h",
+  "titulo": [
+    "Computación e *IA*",
+    "para docentes y",
+    "administrativos"
+  ],
+  "titulo_tam": 86,
+  "lista": [
+    {
+      "icono": "tecnologia/laptop",
+      "texto": "Ofimática para la escuela"
+    },
+    {
+      "icono": "ilustraciones/chip-ia",
+      "texto": "IA con ética, para planear"
+    },
+    {
+      "icono": "academia/reloj",
+      "texto": "Mar y mié, 10 a 12 h",
+      "dato": "{{curso.docentes}}"
+    }
+  ],
+  "lista_alto": 96,
+  "cta": {
+    "titulo": "Pide informes",
+    "texto": "WhatsApp {{whatsapp}}"
+  },
+  "pie": "Cupo: [pendiente] · Constancia: [pendiente]",
+  "fuentes": [
+    "biaani/base-conocimiento/04_eventos_especiales.md → Cursos para profesores y personal administrativo"
+  ],
+  "publicacion": {
+    "redes": [
+      "Facebook"
+    ],
+    "texto": "Curso de computación e inteligencia artificial para docentes y personal administrativo ({{curso.docentes.horas}} h): ofimática aplicada a la escuela, IA como asistente para planear clases y tareas, mantenimiento básico e instalación de software. Martes y miércoles de 10:00 a 12:00 h (próximamente L–V de 16:00 a 18:00 h). {{curso.docentes}} por persona. Informes: WhatsApp {{whatsapp}}.",
+    "hashtags": [
+      "Biaani",
+      "Oaxaca",
+      "Docentes",
+      "InteligenciaArtificial"
+    ],
+    "alt": "Publicación: curso de computación e IA para docentes, temas, horario y precio, con botón de WhatsApp."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "nombre": "Taller {{taller.nombre}}",
+  "formato": "historia",
+  "modo": "oscuro",
+  "fondo": "ciencias",
+  "etiqueta": "{{taller.fecha}}",
+  "titulo": [
+    "Haz tu regalo del",
+    "*Día del Amor*",
+    "y la Amistad"
+  ],
+  "titulo_tam": 92,
+  "texto": "Taller maker de {{taller.horario}}. Cupo: {{taller.cupo}} personas.",
+  "texto_tam": 46,
+  "lista": [
+    {
+      "icono": "arte/tijeras",
+      "texto": "Por persona",
+      "sub": "hasta el {{taller.limite}}",
+      "dato": "{{taller.persona}}"
+    },
+    {
+      "icono": "academia/medalla",
+      "texto": "En pareja",
+      "sub": "adulto + niña o niño",
+      "dato": "{{taller.pareja}}"
+    }
+  ],
+  "lista_alto": 140,
+  "cta": {
+    "titulo": "Aparta tu lugar",
+    "texto": "WhatsApp {{whatsapp}}"
+  },
+  "fuentes": [
+    "biaani/base-conocimiento/02_talleres_mes.md → Próximo taller del quinto sábado"
+  ],
+  "publicacion": {
+    "redes": [
+      "Estado de WhatsApp",
+      "Historia de Facebook"
+    ],
+    "texto": "Taller \"{{taller.nombre}}\", {{taller.fecha}}, {{taller.horario}}. {{taller.persona}} por persona o {{taller.pareja}} en pareja (adulto + niña o niño) si apartas a más tardar el {{taller.limite}}; después {{taller.persona_despues}} / {{taller.pareja_despues}}. Miembros de la academia sin costo. Cupo: {{taller.cupo}} personas. Qué se hace: [pendiente: piezas del taller]. Aparta con anticipo del 50% por WhatsApp {{whatsapp}}.",
+    "alt": "Estado vertical oscuro con íconos de ciencia de fondo: taller Haz tu regalo del Día del Amor y la Amistad, precios por persona y en pareja, y botón para apartar por WhatsApp."
+  }
+}

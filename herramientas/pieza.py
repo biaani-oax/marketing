@@ -26,6 +26,8 @@ _cwd = os.getcwd()
 sys.path.insert(0, os.path.join(KIT, 'scripts'))
 import comun  # noqa: E402  (reutiliza logo, patrón y estilo del kit; cambia el cwd a kit-marca/)
 os.chdir(_cwd)
+from patron_ciencias import cubrir  # noqa: E402
+PENDIENTE = re.compile(r'\[ ?(?:pendiente|PENDIENTE)[^\]]*\]')
 
 FORMATOS = {  # ancho, alto, margen arriba, abajo, izquierda, derecha (zona segura de cada red)
     'post':     (1080, 1350, 80, 80, 80, 80),
@@ -35,9 +37,9 @@ FORMATOS = {  # ancho, alto, margen arriba, abajo, izquierda, derecha (zona segu
 }
 PALETA = {
     'claro':  dict(fondo='#F4EBDC', texto='#20201E', azul='#4B49E8', verde='#8AB801', naranja='#F16A3A',
-                   sup='#FFFFFF', sup_op='.6', contorno='#20201E', sobre_azul='#F4EBDC'),
+                   sup='#FFFFFF', sup_op='.6', contorno='#20201E', sobre_azul='#F4EBDC', pend='#D62828'),
     'oscuro': dict(fondo='#20201E', texto='#F4EBDC', azul='#8393FF', verde='#C7F000', naranja='#FF7F53',
-                   sup='#2C2C29', sup_op='1', contorno='#F4EBDC', sobre_azul='#20201E'),
+                   sup='#2C2C29', sup_op='1', contorno='#F4EBDC', sobre_azul='#20201E', pend='#FF6B6B'),
 }
 NUNITO = '"Nunito","Montserrat",Arial,sans-serif'
 MONO = '"Space Mono","DejaVu Sans Mono",monospace'
@@ -91,7 +93,11 @@ def icono(nombre, x, y, tam, modo, rot=0):
             f'height="{tam:.0f}" viewBox="{vb}">{interior}</svg></g>')
 
 
-def fondo(W, H, modo, c, semilla):
+def fondo(W, H, modo, c, semilla, tipo='marca', opacidad=None):
+    if tipo == 'ciencias':  # patrón de íconos de ciencias y matemáticas (herramientas/patron_ciencias.py)
+        op = opacidad if opacidad is not None else (0.13 if modo == "claro" else 0.2)
+        return (f'<g id="fondo"><rect width="{W}" height="{H}" class="fondo"/>'
+                f'{cubrir(W, H, tam=96 * W / 1080, opacidad=op, modo=modo, semilla=semilla)}</g>')
     if modo == 'claro':
         return comun.fondo_patron(W, H, opacidad=0.16, semilla=semilla, pid='pieza')
     # oscuro: manchas orgánicas en tintes oscuros (sin patrón: una cosa u otra)
@@ -111,8 +117,8 @@ def construir(p):
     css = (f'<style>.f{{font-family:{NUNITO}}} .m{{font-family:{MONO}}} .fondo{{fill:{c["fondo"]}}} '
            f'.tx{{fill:{c["texto"]}}} .az{{fill:{c["azul"]}}} .vd{{fill:{c["verde"]}}} .na{{fill:{c["naranja"]}}} '
            f'.k{{fill:#20201E}} .h{{fill:#F4EBDC}} .sup{{fill:{c["sup"]};fill-opacity:{c["sup_op"]}}} '
-           f'.o{{stroke:{c["contorno"]};stroke-width:3;stroke-linejoin:round}}</style>')
-    out = [css, fondo(W, H, modo, c, p.get('semilla', 7))]
+           f'.o{{stroke:{c["contorno"]};stroke-width:3;stroke-linejoin:round}} .pend{{fill:{c["pend"]}}}</style>')
+    out = [css, fondo(W, H, modo, c, p.get('semilla', 7), p.get('fondo', 'marca'), p.get('fondo_opacidad'))]
 
     # logo
     y = mt
@@ -189,6 +195,17 @@ def construir(p):
         out.append('</g>')
         y -= 22 * s
 
+    # foto: hueco punteado para poner la foto del producto en Inkscape (no se guardan pixeles en git)
+    if p.get('foto'):
+        f = p['foto'] if isinstance(p['foto'], dict) else {'texto': p['foto']}
+        alto = f.get('alto', 420) * s
+        y += 10 * s
+        out.append(f'<g id="foto"><rect x="{ml}" y="{y:.0f}" width="{ancho}" height="{alto:.0f}" rx="{26 * s:.0f}" '
+                   f'class="sup" stroke="{c["contorno"]}" stroke-width="{4 * s:.1f}" stroke-dasharray="{18 * s:.0f} {12 * s:.0f}"/>'
+                   f'<text x="{ml + ancho / 2:.0f}" y="{y + alto / 2 + 12 * s:.0f}" class="f tx" font-size="{34 * s:.0f}" '
+                   f'font-weight="800" text-anchor="middle">{escape(f.get("texto", "[pendiente: foto]"))}</text></g>')
+        y += alto + 10 * s
+
     # llamado a la acción (abajo, bloque naranja con texto carbón)
     pie_h = 0
     if p.get('pie'):
@@ -231,6 +248,7 @@ def construir(p):
                    f'fill="none" stroke="#ff00ff" stroke-dasharray="12 12"/></g>')
 
     titulo = p.get('nombre', 'pieza')
+    out = [PENDIENTE.sub(lambda m: f'<tspan class="pend">{m.group(0)}</tspan>', o) if '<text' in o else o for o in out]
     return comun.doc(W, H, '\n'.join(out), f'{titulo} · {formato} {W}×{H} · modo {modo}'), avisos
 
 
@@ -267,8 +285,8 @@ def generar(carpeta):
     print(f'✓ {os.path.relpath(carpeta, RAIZ)}/pieza.svg' + (' + texto.md' if md else ''))
     for a in avisos:
         print(f'  ⚠ {a}')
-    if '[ PENDIENTE' in svg:
-        print('  ⚠ tiene datos [ PENDIENTE ]: no se publica así')
+    if PENDIENTE.search(svg):
+        print('  ⚠ tiene datos [pendiente] (en rojo): no se publica así')
 
 
 def todas():

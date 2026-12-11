@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- BIAANI · Regreso a clases: sábado 9 de enero · historia 1080×1920 · modo oscuro · editable en Inkscape -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920"><title>Regreso a clases: sábado 9 de enero · historia 1080×1920 · modo oscuro</title>
-<style>.f{font-family:"Nunito","Montserrat",Arial,sans-serif} .m{font-family:"Space Mono","DejaVu Sans Mono",monospace} .fondo{fill:#20201E} .tx{fill:#F4EBDC} .az{fill:#8393FF} .vd{fill:#C7F000} .na{fill:#FF7F53} .k{fill:#20201E} .h{fill:#F4EBDC} .sup{fill:#2C2C29;fill-opacity:1} .o{stroke:#F4EBDC;stroke-width:3;stroke-linejoin:round}</style>
+<style>.f{font-family:"Nunito","Montserrat",Arial,sans-serif} .m{font-family:"Space Mono","DejaVu Sans Mono",monospace} .fondo{fill:#20201E} .tx{fill:#F4EBDC} .az{fill:#8393FF} .vd{fill:#C7F000} .na{fill:#FF7F53} .k{fill:#20201E} .h{fill:#F4EBDC} .sup{fill:#2C2C29;fill-opacity:1} .o{stroke:#F4EBDC;stroke-width:3;stroke-linejoin:round} .pend{fill:#FF6B6B}</style>
 <g id="fondo"><rect width="1080" height="1920" class="fondo"/><circle cx="994" cy="230" r="454" fill="#282E4C"/><circle cx="54" cy="1728" r="389" fill="#384225"/></g>
 <style>
     #logo .carbon{fill:#20201E} #logo .hueso{fill:#F4EBDC} #logo .azul{fill:#8393FF} #logo .verde{fill:#C7F000} #logo .naranja{fill:#FF7F53}

@@ -1,0 +1,39 @@
+{
+  "nombre": "Machote · Marketplace en blanco",
+  "formato": "cuadrado",
+  "modo": "claro",
+  "fondo": "ciencias",
+  "logo": true,
+  "etiqueta": "[pendiente: entrega]",
+  "titulo": [
+    "[pendiente: producto]"
+  ],
+  "titulo_tam": 66,
+  "foto": {
+    "alto": 190,
+    "texto": "[pendiente: foto del producto]"
+  },
+  "lista": [
+    {
+      "icono": "ingenieria/cortadora-laser",
+      "texto": "[pendiente: tamaño]",
+      "dato": "[pendiente]"
+    }
+  ],
+  "lista_alto": 84,
+  "dato_tam": 40,
+  "cta": {
+    "titulo": "Pídelo por WhatsApp",
+    "texto": "{{whatsapp}}"
+  },
+  "fuentes": [
+    "Machote: cambia los [pendiente]"
+  ],
+  "publicacion": {
+    "redes": [
+      "Facebook Marketplace"
+    ],
+    "texto": "Título: [pendiente]\nPrecio: [pendiente]\nCategoría: [pendiente]\nEstado: Nuevo\nDescripción: [pendiente]\nEntrega en {{direccion}}. Pedidos por WhatsApp {{whatsapp}}.",
+    "alt": "[pendiente]"
+  }
+}
