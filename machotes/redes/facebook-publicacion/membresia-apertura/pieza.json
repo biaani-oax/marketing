@@ -1,0 +1,54 @@
+{
+  "nombre": "Membresía con precio de apertura",
+  "formato": "post",
+  "modo": "claro",
+  "fondo": "ciencias",
+  "etiqueta": "Inscríbete hasta el {{apertura.limite}}",
+  "titulo": [
+    "Regulariza y *crea*",
+    "cada sábado"
+  ],
+  "titulo_tam": 96,
+  "texto": "Precio de apertura de la membresía completa, al mes. Lo conservas 12 meses.",
+  "lista": [
+    {
+      "icono": "matematicas/fraccion-pastel",
+      "texto": "Primaria",
+      "dato": "{{completa.primaria}}"
+    },
+    {
+      "icono": "fisica/atomo",
+      "texto": "Secundaria",
+      "dato": "{{completa.secundaria}}"
+    },
+    {
+      "icono": "ilustraciones/robot",
+      "texto": "Bachillerato",
+      "dato": "{{completa.bachillerato}}"
+    }
+  ],
+  "lista_alto": 100,
+  "cta": {
+    "titulo": "Escríbenos por WhatsApp",
+    "texto": "{{whatsapp}}"
+  },
+  "pie": "Sábados 8:00 a 14:00 h · Oaxaca de Juárez",
+  "fuentes": [
+    "biaani/base-conocimiento/01_info_general.md → Precios de la membresía mensual"
+  ],
+  "publicacion": {
+    "redes": [
+      "Facebook",
+      "Instagram"
+    ],
+    "texto": "Cada sábado: 1 h de regularización (matemáticas y física) + 2 h de maker y proyectos (impresión 3D, láser, electrónica, programación, IA).\nPrecio de apertura de la membresía completa: {{completa.primaria}} primaria, {{completa.secundaria}} secundaria y {{completa.bachillerato}} bachillerato al mes, si te inscribes a más tardar el {{apertura.limite}} (lo conservas 12 meses). Inscripción con kit de bienvenida: {{inscripcion}}.\n¿Quieres conocernos primero? Clase muestra desde {{muestra.primaria}}. WhatsApp {{whatsapp}}.",
+    "hashtags": [
+      "Biaani",
+      "Oaxaca",
+      "Regularizacion",
+      "STEAM",
+      "Maker"
+    ],
+    "alt": "Publicación con íconos de ciencia de fondo: membresía de los sábados con precio de apertura por nivel y botón de WhatsApp."
+  }
+}

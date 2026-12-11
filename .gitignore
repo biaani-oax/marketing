@@ -27,6 +27,7 @@ videos/hyperframes/proyectos/*/AGENTS.md
 *.heic
 redes/**/*.pdf
 impresos/**/*.pdf
+machotes/**/*.pdf
 # LaTeX: generados por impresos/latex/compilar.py
 impresos/latex/datos-central.tex
 *.aux

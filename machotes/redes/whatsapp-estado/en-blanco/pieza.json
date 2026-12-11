@@ -1,0 +1,41 @@
+{
+  "nombre": "Machote · estado de WhatsApp en blanco",
+  "formato": "historia",
+  "modo": "oscuro",
+  "fondo": "ciencias",
+  "etiqueta": "[pendiente: fecha o tema]",
+  "titulo": [
+    "[pendiente: titular",
+    "de *3 líneas* máx.]"
+  ],
+  "titulo_tam": 96,
+  "texto": "[pendiente: una frase corta, ≤ 12 palabras en total]",
+  "texto_tam": 48,
+  "lista": [
+    {
+      "icono": "academia/calendario",
+      "texto": "[pendiente: dato]",
+      "dato": "[pendiente]"
+    }
+  ],
+  "lista_alto": 140,
+  "iconos": [
+    "ilustraciones/robot"
+  ],
+  "cta": {
+    "titulo": "Escríbenos por WhatsApp",
+    "texto": "{{whatsapp}}"
+  },
+  "fuentes": [
+    "Machote: cambia los [pendiente] por datos del central (biaani/base-conocimiento)"
+  ],
+  "publicacion": {
+    "redes": [
+      "Estado de WhatsApp",
+      "Historia de Facebook",
+      "Historia de Instagram"
+    ],
+    "texto": "[pendiente: texto que acompaña el estado]. WhatsApp {{whatsapp}}.",
+    "alt": "[pendiente: describe la imagen]"
+  }
+}

@@ -6,6 +6,8 @@ Se corren **desde la raíz** de `marketing/`. Solo necesitan Python 3 y el subm�
 |---|---|
 | `datos.py` | lee precios y contacto de `biaani/base-conocimiento/` y los da a las piezas como `{{clave}}` |
 | `pieza.py` | `pieza.json` → `pieza.svg` (editable en Inkscape) + `texto.md` (copy para la red) |
+| `patron_ciencias.py` | patrón de íconos de ciencias y matemáticas (completo o semitransparente) y láminas en `marca/patron-ciencias/` |
+| `machotes.py` | tarjeta, portada de Facebook, sobre y gafete en SVG (`machotes/`) |
 | `revisar.py` | antes de publicar: imágenes de pixeles en git, precios que no están en el central, datos pendientes, SVG desactualizados |
 
 ```bash
@@ -28,6 +30,9 @@ python herramientas/revisar.py
   "lista": [ { "icono": "matematicas/fraccion-pastel", "texto": "Primaria", "sub": "opcional", "dato": "{{completa.primaria}}" } ],
   "lista_alto": 104,                     // alto de cada tarjeta
   "iconos": ["ilustraciones/robot"],     // decoración: llena el hueco que quede antes del CTA
+  "fondo": "ciencias",                   // opcional: patrón de íconos de ciencias (si no, el patrón geométrico de marca)
+  "fondo_opacidad": 0.13,                // opcional: 1 = completo, 0.13 = suave
+  "foto": { "alto": 190, "texto": "[pendiente: foto del producto]" },  // hueco punteado para poner la foto en Inkscape
   "cta": { "titulo": "Escríbenos por WhatsApp", "texto": "{{whatsapp}}" },
   "pie": "{{instagram}} · Oaxaca de Juárez",
   "fuentes": ["biaani/base-conocimiento/01_info_general.md → Precios"],   // de dónde salen los datos
@@ -42,9 +47,12 @@ python herramientas/revisar.py
 | `{{whatsapp}}` `{{correo}}` `{{instagram}}` `{{facebook}}` `{{direccion}}` | contacto |
 | `{{completa.primaria}}` `{{examen.secundaria}}` `{{media.bachillerato}}` … | membresía mensual por nivel |
 | `{{muestra.primaria}}` … `{{inscripcion}}` | clase muestra e inscripción |
+| `{{regular.primaria}}` `{{apertura.limite}}` `{{linea.secundaria}}` `{{hermanos}}` `{{recargo}}` | precio regular, fecha límite de apertura, regularización en línea |
+| `{{taller.nombre}}` `{{taller.fecha}}` `{{taller.persona}}` `{{taller.pareja}}` `{{taller.limite}}` `{{taller.cupo}}` … | próximo taller del quinto sábado (`02_talleres_mes.md`) |
+| `{{curso.docentes}}` `{{grupo.escolar}}` | cursos y grupos escolares (`04_eventos_especiales.md`) |
 | `{{precio:Adorno de MDF con foto}}` | **cualquier** fila de una tabla de `01`–`04`: busca la primera columna y devuelve la última |
 
-Si un dato no existe o dice `[COMPLETAR]` en el central, la pieza muestra `[ PENDIENTE: … ]` y `revisar.py` avisa.
+Si un dato no existe o dice `[COMPLETAR]` en el central, la pieza muestra `[pendiente: …]` en rojo y `revisar.py` avisa.
 
 ### Avisos de pieza.py
 - *el contenido se encima con el CTA*: acorta el texto, quita una tarjeta o baja `titulo_tam` / `lista_alto`.

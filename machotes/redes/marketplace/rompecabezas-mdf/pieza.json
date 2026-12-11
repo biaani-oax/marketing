@@ -1,0 +1,44 @@
+{
+  "nombre": "Rompecabezas de MDF con tu foto",
+  "formato": "cuadrado",
+  "modo": "claro",
+  "fondo": "ciencias",
+  "logo": true,
+  "etiqueta": "Entrega en 3 a 5 días",
+  "titulo": [
+    "Rompecabezas con *tu foto*"
+  ],
+  "titulo_tam": 66,
+  "foto": {
+    "alto": 190,
+    "texto": "[pendiente: foto de un rompecabezas terminado]"
+  },
+  "lista": [
+    {
+      "icono": "arte/rompecabezas",
+      "texto": "10×15 cm · 12 piezas",
+      "dato": "{{precio:10×15 cm}}"
+    },
+    {
+      "icono": "arte/rompecabezas",
+      "texto": "20×30 cm · 48 piezas",
+      "dato": "{{precio:20×30 cm}}"
+    }
+  ],
+  "lista_alto": 84,
+  "dato_tam": 40,
+  "cta": {
+    "titulo": "Pídelo por WhatsApp",
+    "texto": "{{whatsapp}}"
+  },
+  "fuentes": [
+    "biaani/base-conocimiento/03_catalogo_productos.md → Rompecabezas personalizados de MDF"
+  ],
+  "publicacion": {
+    "redes": [
+      "Facebook Marketplace"
+    ],
+    "texto": "Título: Rompecabezas de MDF personalizado con tu foto\nPrecio: desde {{precio:10×15 cm}}\nCategoría: Juguetes y juegos\nEstado: Nuevo\nDescripción: Rompecabezas con tu foto o diseño, grabado y cortado con láser en MDF de 3 mm. Se entrega en bolsa de regalo.\n· 10×15 cm, 12 piezas: {{precio:10×15 cm}}\n· 15×20 cm, 24 piezas: {{precio:15×20 cm}}\n· 20×30 cm, 48 piezas: {{precio:20×30 cm}}\n· A4, 70 piezas: {{precio:A4 (21×29.7 cm)}}\nEntrega en 3 a 5 días hábiles. Pedidos por WhatsApp {{whatsapp}}.",
+    "alt": "Rompecabezas de MDF con foto, dos tamaños con precio y botón para pedir por WhatsApp."
+  }
+}

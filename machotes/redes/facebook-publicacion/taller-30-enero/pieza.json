@@ -1,0 +1,50 @@
+{
+  "nombre": "Taller {{taller.nombre}}",
+  "formato": "post",
+  "modo": "claro",
+  "fondo": "ciencias",
+  "etiqueta": "{{taller.fecha}} · {{taller.horario}}",
+  "titulo": [
+    "Haz tu regalo del",
+    "*Día del Amor* y la Amistad"
+  ],
+  "titulo_tam": 84,
+  "texto": "Taller maker para chicos y grandes. Miembros de la academia: sin costo.",
+  "lista": [
+    {
+      "icono": "arte/tijeras",
+      "texto": "Por persona",
+      "sub": "hasta el {{taller.limite}}",
+      "dato": "{{taller.persona}}"
+    },
+    {
+      "icono": "academia/medalla",
+      "texto": "En pareja",
+      "sub": "adulto + niña o niño",
+      "dato": "{{taller.pareja}}"
+    }
+  ],
+  "lista_alto": 118,
+  "cta": {
+    "titulo": "Aparta tu lugar",
+    "texto": "WhatsApp {{whatsapp}}"
+  },
+  "pie": "Cupo: {{taller.cupo}} personas · Oaxaca de Juárez",
+  "fuentes": [
+    "biaani/base-conocimiento/02_talleres_mes.md → Próximo taller del quinto sábado"
+  ],
+  "publicacion": {
+    "redes": [
+      "Facebook",
+      "Instagram"
+    ],
+    "texto": "💝 Taller \"{{taller.nombre}}\"\n📅 {{taller.fecha}}, {{taller.horario}}\n💲 {{taller.persona}} por persona o {{taller.pareja}} en pareja (adulto + niña o niño) si apartas a más tardar el {{taller.limite}}. Después: {{taller.persona_despues}} / {{taller.pareja_despues}}.\n🎓 Miembros de la academia: sin costo.\n👥 Cupo: {{taller.cupo}} personas.\n🛠️ Qué haremos: [pendiente: piezas del taller]\nAparta con anticipo del 50% por WhatsApp {{whatsapp}}.",
+    "hashtags": [
+      "Biaani",
+      "Oaxaca",
+      "TallerMaker",
+      "DiaDelAmorYLaAmistad"
+    ],
+    "alt": "Publicación con íconos de ciencia de fondo: taller Haz tu regalo del Día del Amor y la Amistad, fecha, precios por persona y en pareja y botón de WhatsApp."
+  }
+}

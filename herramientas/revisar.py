@@ -44,8 +44,8 @@ for raiz, dirs, archivos in os.walk(RAIZ):
     for precio in sorted(set(re.findall(r'\$[\d,]+', textos))):
         if precio.rstrip(',') not in precios_central:
             errores.append(f'{rel}: el precio {precio} no aparece en biaani/base-conocimiento (¿inventado o desactualizado?)')
-    if re.search(r'PENDIENTE|COMPLETAR', textos):
-        avisos.append(f'{rel}: tiene datos [ PENDIENTE ]; no se publica hasta llenarlos en el central')
+    if re.search(r'PENDIENTE|COMPLETAR', textos, re.I) and not rel.startswith('machotes'):  # los machotes sí llevan [pendiente]
+        avisos.append(f'{rel}: tiene datos [ PENDIENTE ]; no se publica hasta llenarlos (salen en rojo)')
     if os.path.getmtime(os.path.join(raiz, 'pieza.json')) > os.path.getmtime(os.path.join(raiz, 'pieza.svg')) + 1:
         avisos.append(f'{rel}: pieza.json es más nuevo que pieza.svg → python herramientas/pieza.py {rel}')
 

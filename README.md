@@ -1,7 +1,7 @@
 # Biaani · marketing
 
 Aquí se **produce** la publicidad de Biaani: redes sociales, videos, carteles, trípticos y papelería.
-Todo es **vector o texto** (SVG, HTML, LaTeX, Python, Markdown). Las imágenes de pixeles (PNG, JPG) y los
+Todo es **vector o texto** (SVG, Typst, HTML, LaTeX, Python, Markdown). Las imágenes de pixeles (PNG, JPG) y los
 MP4 se generan en tu computadora y **no se suben**.
 
 Los datos y la marca **no se copian aquí**: viven en sus repositorios y se enlazan como submódulos.
@@ -12,10 +12,11 @@ marketing/
 ├── moodle/      ← SUBMÓDULO biaani-oax/moodle: materias y guías de estudio en LaTeX (solo lectura)
 ├── webpage/     ← SUBMÓDULO biaani-oax/webpage: página web de Biaani (solo lectura)
 │
-├── marca/       ← atajos a la marca + tipografías por uso + formatos y zonas seguras
+├── machotes/    ← PLANTILLAS listas: estados, publicaciones, Marketplace, portada, tarjeta, trípticos, papelería
+├── marca/       ← atajos a la marca + tipografías por uso + formatos + patrón de ciencias
 ├── contenido/   ← dónde está cada dato, calendario editorial, frases, CTA y hashtags
 ├── redes/       ← una carpeta por red: instagram, facebook, tiktok, whatsapp, google-maps
-├── impresos/    ← papelería: posters, flyers, trípticos, LaTeX (carteles con precios)
+├── impresos/    ← papelería: posters, flyers, trípticos, Typst (documentos) y LaTeX (carteles con precios)
 ├── videos/      ← reels y videos con HyperFrames (HTML → MP4 en tu Mac)
 ├── web/         ← atajos a la página web y a la página de enlaces
 └── herramientas/← Python: genera piezas SVG desde los datos del central y revisa antes de publicar
@@ -33,6 +34,7 @@ marketing/
 | reglas de marca (colores, contraste, estilo) | `biaani/planes-y-guias/reglas-de-marca.md` |
 | logo, íconos (110), patrón | `biaani/kit-marca/logo/` · `biaani/kit-marca/iconos/` · `biaani/kit-marca/patrones/` |
 | plan de publicidad y de comunicación | `biaani/planes-y-guias/plan-publicidad.md` · `plan-comunicacion.md` |
+| machotes para empezar (redes, tarjeta, trípticos, recibos…) | [`machotes/README.md`](machotes/README.md) |
 | qué fuente uso para cada cosa | [`marca/tipografias.md`](marca/tipografias.md) |
 | tamaños de cada red y de cada papel | [`marca/formatos.md`](marca/formatos.md) |
 | qué publico esta semana | [`contenido/calendario-editorial.md`](contenido/calendario-editorial.md) |
@@ -76,6 +78,6 @@ git submodule add ../nombre-del-repo.git nombre-del-repo
 (La ruta `../` funciona porque todos están en `github.com/biaani-oax`.) Agrégalo a la tabla de arriba y a `CLAUDE.md`.
 
 ## Reglas generales
-- **Nunca** se inventan precios, fechas ni teléfonos: se leen del central. Si falta un dato, queda `[ PENDIENTE: … ]` y la pieza no se publica.
+- **Nunca** se inventan precios, fechas ni teléfonos: se leen del central. Si falta un dato, queda `[pendiente: …]` en rojo y la pieza no se publica.
 - Los submódulos son **solo lectura**: los cambios se hacen en su propio repositorio.
 - Cada pieza vive en su carpeta `AAAA-MM-DD-tema/` (o `AAAA-MM-tema/`) dentro de la red o el impreso donde se publica primero.
