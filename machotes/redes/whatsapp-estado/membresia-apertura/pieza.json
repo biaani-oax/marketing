@@ -1,0 +1,48 @@
+{
+  "nombre": "Membresía con precio de apertura",
+  "formato": "historia",
+  "modo": "oscuro",
+  "fondo": "ciencias",
+  "etiqueta": "Hasta el {{apertura.limite}}",
+  "titulo": [
+    "Precio de",
+    "*apertura*",
+    "por 12 meses"
+  ],
+  "titulo_tam": 110,
+  "texto": "Membresía completa, cada sábado:",
+  "texto_tam": 46,
+  "lista": [
+    {
+      "icono": "matematicas/fraccion-pastel",
+      "texto": "Primaria",
+      "dato": "{{completa.primaria}}"
+    },
+    {
+      "icono": "fisica/atomo",
+      "texto": "Secundaria",
+      "dato": "{{completa.secundaria}}"
+    },
+    {
+      "icono": "ilustraciones/robot",
+      "texto": "Bachillerato",
+      "dato": "{{completa.bachillerato}}"
+    }
+  ],
+  "lista_alto": 118,
+  "cta": {
+    "titulo": "Inscríbete por WhatsApp",
+    "texto": "{{whatsapp}}"
+  },
+  "fuentes": [
+    "biaani/base-conocimiento/01_info_general.md → Precio de apertura de la membresía completa"
+  ],
+  "publicacion": {
+    "redes": [
+      "Estado de WhatsApp",
+      "Historia de Facebook"
+    ],
+    "texto": "Precio de apertura de la membresía completa: {{completa.primaria}} primaria, {{completa.secundaria}} secundaria y {{completa.bachillerato}} bachillerato al mes, si te inscribes a más tardar el {{apertura.limite}}. Lo conservas 12 meses. Desde el {{regular.desde}}: {{regular.primaria}}, {{regular.secundaria}} y {{regular.bachillerato}}. WhatsApp {{whatsapp}}.",
+    "alt": "Estado vertical oscuro: precio de apertura de la membresía completa por nivel y botón para inscribirse por WhatsApp."
+  }
+}

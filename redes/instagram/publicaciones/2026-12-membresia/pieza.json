@@ -1,0 +1,24 @@
+{
+  "nombre": "Membresía de los sábados",
+  "formato": "post",
+  "modo": "claro",
+  "etiqueta": "Sábados · 8:00 a 14:00 h",
+  "titulo": ["Regulariza y *crea* cosas reales"],
+  "titulo_tam": 96,
+  "texto": "Mate y física + 3D, láser, robótica y programación. Membresía completa al mes:",
+  "lista": [
+    { "icono": "matematicas/fraccion-pastel", "texto": "Primaria", "dato": "{{completa.primaria}}" },
+    { "icono": "ingenieria/engranes", "texto": "Secundaria", "dato": "{{completa.secundaria}}" },
+    { "icono": "ilustraciones/robot", "texto": "Bachillerato", "dato": "{{completa.bachillerato}}" }
+  ],
+  "lista_alto": 104,
+  "cta": { "titulo": "Escríbenos por WhatsApp", "texto": "{{whatsapp}}" },
+  "pie": "{{instagram}} · Oaxaca de Juárez",
+  "fuentes": ["biaani/base-conocimiento/01_info_general.md → Precios de la membresía mensual", "biaani/base-conocimiento/01_info_general.md → Horarios de atención"],
+  "publicacion": {
+    "redes": ["Instagram (feed)", "Facebook"],
+    "texto": "Cada sábado en Biaani: 1 h de regularización en matemáticas y física, 2 h de maker y proyectos (impresión 3D, láser, robótica, programación) y 1 h de tiempo libre.\n\nMembresía completa al mes: primaria {{completa.primaria}}, secundaria {{completa.secundaria}}, bachillerato {{completa.bachillerato}}. También hay media membresía y preparación para examen de ingreso.\n\n¿Quieres conocernos? Agenda una clase muestra: se abona a tu primera mensualidad. Escríbenos por WhatsApp al {{whatsapp}}.",
+    "hashtags": ["Biaani", "AprenderHaciendo", "STEAM", "Oaxaca", "MakerSpace", "Regularización"],
+    "alt": "Post de Biaani con fondo color hueso: 'Regulariza y crea cosas reales'. Tres tarjetas con el precio mensual de la membresía completa para primaria, secundaria y bachillerato, y un botón naranja para escribir por WhatsApp."
+  }
+}

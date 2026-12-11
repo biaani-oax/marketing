@@ -1,0 +1,47 @@
+{
+  "nombre": "Machote · publicación de Facebook en blanco",
+  "formato": "post",
+  "modo": "claro",
+  "fondo": "ciencias",
+  "etiqueta": "[pendiente: fecha o tema]",
+  "titulo": [
+    "[pendiente: titular con",
+    "una *palabra* en azul]"
+  ],
+  "titulo_tam": 86,
+  "texto": "[pendiente: texto de apoyo, ≤ 25 palabras en toda la imagen]",
+  "lista": [
+    {
+      "icono": "academia/calendario",
+      "texto": "[pendiente: dato 1]",
+      "dato": "[pendiente]"
+    },
+    {
+      "icono": "academia/reloj",
+      "texto": "[pendiente: dato 2]",
+      "dato": "[pendiente]"
+    }
+  ],
+  "lista_alto": 110,
+  "cta": {
+    "titulo": "Escríbenos por WhatsApp",
+    "texto": "{{whatsapp}}"
+  },
+  "pie": "{{instagram}} · Oaxaca de Juárez",
+  "fuentes": [
+    "Machote: cambia los [pendiente] por datos del central"
+  ],
+  "publicacion": {
+    "redes": [
+      "Facebook",
+      "Instagram"
+    ],
+    "texto": "[pendiente: copy de la publicación]",
+    "hashtags": [
+      "Biaani",
+      "Oaxaca",
+      "STEAM"
+    ],
+    "alt": "[pendiente]"
+  }
+}
