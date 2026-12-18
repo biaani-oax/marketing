@@ -1,0 +1,46 @@
+/* BIAANI · PROPUESTA de tokens (2026-12-18). NO es la fuente de verdad:
+   la marca vigente sigue en biaani/kit-marca/marca/tokens.css.
+   Cuando se elija una variante, este bloque se pasa al repo central.
+   Uso: <body data-variante="c" data-superficie="moodle"> */
+
+/* ---------- A · Señal (tecnológica, nocturna) ---------- */
+[data-variante="a"] {
+  --tinta:#14152B; --papel:#F6F5F1;
+  --violeta:#5865F2;          /* bloques con texto blanco (4.6:1) */
+  --violeta-texto:#4752C4;    /* violeta como texto sobre papel */
+  --violeta-noche:#8C95FF;    /* violeta en modo oscuro (6.7:1 sobre tinta) */
+  --verde:#1F9D74; --verde-noche:#3DDCA6;   /* sobre verde: texto tinta */
+  --terroso:#D9603B; --terroso-noche:#FF8A5C; /* CTA con texto tinta */
+  --texto-cta:#14152B;
+  --noche-2:#1F2140; --noche-3:#2A2D55;
+  --fuente-titulos:"Space Grotesk",sans-serif; --fuente-texto:"Inter",sans-serif;
+  --radio:14px;
+}
+/* ---------- B · Cuaderno (editorial, académica) ---------- */
+[data-variante="b"] {
+  --tinta:#1C1B29; --papel:#F2EEE6;
+  --violeta:#4F46D8; --violeta-texto:#4F46D8; --violeta-noche:#9C95FF;
+  --verde:#2E6B55; --verde-noche:#7FC4A5;
+  --terroso:#B5532F; --terroso-noche:#E8885E; --texto-cta:#FFFFFF;
+  --ocre:#D49A3A;   /* detalles; nunca texto sobre papel */
+  --noche-2:#26253A; --noche-3:#33314D;
+  --fuente-titulos:"Fraunces",serif; --fuente-texto:"Manrope",sans-serif;
+  --radio:4px;
+}
+/* ---------- C · Cantera (Oaxaca contemporánea) · recomendada ---------- */
+[data-variante="c"] {
+  --tinta:#1D1A21; --papel:#F3EDE3;
+  --violeta:#5D52E0; --violeta-texto:#5D52E0; --violeta-noche:#A39BFF;
+  --verde:#4E7D60; --verde-noche:#93C6A4;   /* verde cantera */
+  --terroso:#BD522C; --terroso-noche:#F08A5D; --texto-cta:#FFFFFF; /* barro rojo */
+  --cempasuchil:#E8A13A;  /* etiquetas sobre tinta; nunca texto sobre papel */
+  --noche-2:#2A2633; --noche-3:#38334A;
+  --fuente-titulos:"Plus Jakarta Sans",sans-serif; --fuente-texto:"Plus Jakarta Sans",sans-serif;
+  --radio:20px;
+}
+:root { --fuente-datos:"Space Mono",monospace; }
+
+/* ---------- Superficies (iguales en las tres variantes) ---------- */
+[data-superficie="web"]        { --fondo:var(--papel);  --texto:var(--tinta); --acento:var(--violeta-texto); --cta:var(--terroso); }
+[data-superficie="plataforma"] { --fondo:var(--papel);  --texto:var(--tinta); --barra:var(--violeta); --progreso:var(--verde); --cta:var(--violeta); }
+[data-superficie="moodle"]     { --fondo:var(--tinta);  --superficie:var(--noche-2); --borde:var(--noche-3); --texto:var(--papel); --acento:var(--violeta-noche); --progreso:var(--verde-noche); }
