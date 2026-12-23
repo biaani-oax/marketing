@@ -1,6 +1,6 @@
 # Propuesta de identidad · diciembre 2026
 
-Estado: **propuesta, sin decidir**. La marca vigente sigue en `biaani/kit-marca/marca/tokens.css`;
+Estado: **propuesta**. Favorita (en espera): **Iris + Lavanda** con su modo oscuro **Aurora** → [`tokens-iris-lavanda.css`](tokens-iris-lavanda.css). Las variantes A/B/C de abajo fueron la ronda 1 y no convencieron. La marca vigente sigue en `biaani/kit-marca/marca/tokens.css`;
 no uses estos colores en piezas hasta que se elija una variante y se pase al repo central.
 
 Vistas previas (lienzo con las 3 variantes, superficies y redes): https://claude.ai/artifact/UUebkTuSwGVvwE8xRoQ7R5
