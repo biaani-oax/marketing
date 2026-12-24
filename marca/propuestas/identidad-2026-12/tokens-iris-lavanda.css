@@ -23,3 +23,12 @@
   --exito:#2BFF88; --aviso:#FFD43B; --error:#FF4D6D; --info:#3DD8FF; --rosa-especial:#FF6FD8;
   --fuente-datos:"JetBrains Mono",monospace;  /* 300 */
 }
+/* Tema intermedio: plataforma de alumnos (el azul violáceo como fondo) */
+[data-modo="plataforma"] {
+  --fondo:#252B7A; --panel:#2F3693; --barra:#1D2266; --borde:#4048B0;
+  --texto:#FFFFFF; --texto-tenue:#C5CAF5;   /* 12.3:1 y 7.7:1 */
+  --azul-suave:#B4BAFF; --salvia:#9CDCC0; --cobre:#FF9F6B;
+  --boton:#F4F5F8; --boton-texto:#4752C4;   /* botón principal: papel con texto azul */
+  --exito:#2BFF88; --aviso:#FFD43B; --error:#FF4D6D; --info:#3DD8FF;
+}
+/* Asignación: página web = claro (:root) · plataforma = intermedio · Moodle = aurora */
