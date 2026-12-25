@@ -1,0 +1,34 @@
+/* BIAANI · paleta "Iris + Lavanda" (ronda 3, 2026-12-23) · LA FAVORITA, en espera.
+   Todavía no es la fuente de verdad (esa sigue en biaani/kit-marca/marca/tokens.css).
+   Claro = web, plataforma, impresos. Oscuro "Aurora" = Moodle, TikTok, pantallas internas. */
+:root {
+  --tinta:#111427; --papel:#F4F5F8;
+  --azul:#4752C4;         /* color de marca; texto blanco 6.4:1 */
+  --azul-claro:#5865F2;   /* hover, bloques grandes */
+  --salvia:#5E8F78;       /* progreso, etiquetas; texto tinta */
+  --salvia-texto:#3F7360; /* salvia como texto sobre papel */
+  --cobre:#AE6036;        /* solo la acción principal; texto blanco */
+  --fuente-titulos:"Jost",sans-serif;  /* 200–300, letter-spacing .015em */
+  --fuente-texto:"Jost",sans-serif;    /* 400 */
+  --fuente-datos:"DM Mono",monospace;
+}
+[data-modo="aurora"] {
+  --fondo:#080A18; --panel:#10142A; --borde:#1F2547;
+  --texto:#E3E7FF; --texto-tenue:#8D95BD;   /* 6.7:1 */
+  --azul:#6E7BFF; --azul-suave:#8C95FF;      /* el mismo azul, encendido */
+  --salvia:#9CDCC0; --cobre:#FF9F6B;
+  --violeta-transicion:#8B7CFF;              /* solo dentro de degradados */
+  --aurora:linear-gradient(90deg,#9CDCC0,#6E7BFF 55%,#8B7CFF);
+  /* estados: brillantes y propios, nunca se usan como botón */
+  --exito:#2BFF88; --aviso:#FFD43B; --error:#FF4D6D; --info:#3DD8FF; --rosa-especial:#FF6FD8;
+  --fuente-datos:"JetBrains Mono",monospace;  /* 300 */
+}
+/* Tema intermedio: plataforma de alumnos (el azul violáceo como fondo) */
+[data-modo="plataforma"] {
+  --fondo:#252B7A; --panel:#2F3693; --barra:#1D2266; --borde:#4048B0;
+  --texto:#FFFFFF; --texto-tenue:#C5CAF5;   /* 12.3:1 y 7.7:1 */
+  --azul-suave:#B4BAFF; --salvia:#9CDCC0; --cobre:#FF9F6B;
+  --boton:#F4F5F8; --boton-texto:#4752C4;   /* botón principal: papel con texto azul */
+  --exito:#2BFF88; --aviso:#FFD43B; --error:#FF4D6D; --info:#3DD8FF;
+}
+/* Asignación: página web = claro (:root) · plataforma = intermedio · Moodle = aurora */
